@@ -1,0 +1,16 @@
+node_modules/
+.env
+*.log
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Candidate submissions (for when reviewing)
+submissions/
+
+# Answer key files (don't share with candidates)
+ANSWER_KEY.md
+server-fixed.js
+GRADING_SHEET.md
+test-exploit.sh
